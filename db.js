@@ -1,4 +1,4 @@
-require("dotenv").config();
+require("dotenv").config({ quiet: true });
 const { Sequelize } = require("sequelize");
 
 // One shared connection, used by the model and the seed script.
